@@ -1,4 +1,4 @@
-package sessiontest;
+package assignment7;
 import java.util.Scanner;
 
 public class GCDandLCM {
